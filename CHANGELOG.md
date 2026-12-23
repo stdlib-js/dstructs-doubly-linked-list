@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-09)
+## Unreleased (2026-12-23)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`4b083ba`](https://github.com/stdlib-js/stdlib/commit/4b083ba4436777c27e32409c5c6d6860f8705cb9) - preserve direction in `dstructs/doubly-linked-list` iterators [(#17825)](https://github.com/stdlib-js/stdlib/pull/17825)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`4b083ba`](https://github.com/stdlib-js/stdlib/commit/4b083ba4436777c27e32409c5c6d6860f8705cb9) - **fix:** preserve direction in `dstructs/doubly-linked-list` iterators [(#17825)](https://github.com/stdlib-js/stdlib/pull/17825) _(by Abhay Siri A M)_
 -   [`abd06b9`](https://github.com/stdlib-js/stdlib/commit/abd06b9d24b3efb9a38a35c4fabcb428faaca44b) - **bench:** refactor to use string interpolation in `dstructs` [(#11617)](https://github.com/stdlib-js/stdlib/pull/11617) _(by Karan Anand)_
 
 </details>
@@ -24,8 +35,9 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
+-   Abhay Siri A M
 -   Karan Anand
 
 </section>
